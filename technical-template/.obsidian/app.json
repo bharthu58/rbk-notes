@@ -1,0 +1,10 @@
+{
+  "livePreview": true,
+  "readableLineLength": true,
+  "alwaysUpdateLinks": true,
+  "defaultViewMode": "preview",
+  "propertiesInDocument": "hidden",
+  "showUnsupportedFiles": false,
+  "attachmentFolderPath": "./",
+  "promptDelete": false
+}

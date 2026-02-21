@@ -1,0 +1,30 @@
+{
+  "accentColor": "",
+  "cssTheme": "Minimal",
+  "enabledCssSnippets": [
+    "mermaid",
+    "MCL Multi Column",
+    "MCL Wide Views",
+    "carousel",
+    "table",
+    "minimal_theme_mods",
+    "MCL Gallery Cards",
+    "images",
+    "callouts",
+    "workspace-background",
+    "buttons",
+    "clock",
+    "stickies",
+    "time_of_day",
+    "headers",
+    "view",
+    "properties",
+    "canvas-candy",
+    "heatmap_custom_styling",
+    "bases-cards"
+  ],
+  "translucency": false,
+  "interfaceFontFamily": "Inter",
+  "baseFontSize": 16,
+  "theme": "obsidian"
+}
